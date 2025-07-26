@@ -5,6 +5,7 @@ en tiempo real.
 
 ## Demo
 
+👉 [Ver versión desplegada en Vercel](https://barcelona-dashboard.vercel.app/)
 
 ## 🚀 Tecnologías y utilidades
 
