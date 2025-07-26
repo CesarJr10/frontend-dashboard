@@ -1,0 +1,35 @@
+# 📦 Node modules y dependencias
+node_modules/
+package-lock.json
+
+# ⚡ Vite build y cache
+dist/
+.vite/
+
+# 🧠 Archivos de compilación TypeScript
+*.tsbuildinfo
+
+# 🔍 Variables de entorno
+.env
+.env.*.local
+
+# 💻 Configuración del editor
+.vscode/
+.idea/
+
+# 🧪 Test coverage
+coverage/
+
+# 💡 Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# 🗑️ Archivos temporales o de backup
+*.log
+*.tmp
+*.swp
+*.swo
+
+# 🚫 Archivos generados por shadcn/ui
+components.json
+.vercel
