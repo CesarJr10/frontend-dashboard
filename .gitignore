@@ -32,3 +32,7 @@ Thumbs.db
 
 # 🚫 Archivos generados por shadcn/ui
 components.json
+<<<<<<< HEAD
+=======
+.vercel
+>>>>>>> recuperacion-cambios

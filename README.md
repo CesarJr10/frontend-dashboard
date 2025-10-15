@@ -4,7 +4,12 @@ Aplicación web responsiva que consume datos mock reales sobre el club FC Barcel
 en tiempo real. 
 
 ## Demo
+<<<<<<< HEAD
 https://barcelona-dashboard.vercel.app/
+=======
+
+👉 [Ver versión desplegada en Vercel](https://barcelona-dashboard.vercel.app/)
+>>>>>>> recuperacion-cambios
 
 ## 🚀 Tecnologías y utilidades
 
@@ -49,7 +54,16 @@ npm run dev
 ✅ SEO optimizado
 (te invito a correr la web para ver todas las caracteristicas que tiene)
 
+<<<<<<< HEAD
 
 ## Autor
 Cesar Contreras - Frontend Developer
 LinkedIn | www.linkedin.com/in/cesar-contreras-3a89b9345
+=======
+## Dato sobre la entrega
+- El proyecto fue desarrollado dentro del plazo establecido. La subida al repositorio se realizó posteriormente por motivos técnicos. Toda la funcionalidad fue completada previamente.
+
+## Autor
+Cesar Contreras - Frontend Developer
+LinkedIn | www.linkedin.com/in/cesar-contreras-3a89b9345
+>>>>>>> recuperacion-cambios
